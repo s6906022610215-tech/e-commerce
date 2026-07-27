@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:1200px;
+    margin:auto;
+    background:#fff;
+  
+}
+
+
+
+.header{
+    width:100%;
+    text-align:center;
+    background:#fff;
+    padding:0;
+}
+
+.header img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+}
+
+
+
+.topmenu{
+    width:100%;
+    background:#2c3e50;
+    overflow:hidden;
+}
+
+.topmenu ul{
+    list-style:none;
+}
+
+.topmenu ul li{
+    float:left;
+}
+
+.topmenu ul li a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+}
+
+.topmenu ul li a:hover{
+    background:#ff0000;
+}
+
+
+
+.sidebar{
+    width:20%;
+    float:left;
+    background:#ecf0f1;
+    min-height:2300px;
+    padding:20px;
+
+}
+.sidebar h3{
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin-bottom:12px;
+}
+
+.sidebar ul li a{
+    text-decoration:none;
+    color:#333;
+}
+
+.sidebar ul li a:hover{
+    color:#3498db;
+}
+
+.sidebar ul li{
+    backpround: #e5e5e5:\;
+    heinght: 100%;
+}
+
+
+
+.content{
+    width:80%;
+    float:left;
+    padding:20px;
+}
+
+
+
+.product{
+    width:30%;
+    float:left;
+    border:1px solid #ccc;
+    margin:1.5%;
+    padding:15px;
+    text-align:center;
+}
+
+.product img{
+    width:100%;
+    height:180px;
+}
+
+.product h3{
+    margin:10px 0;
+}
+
+.product p{
+    margin:8px 0;
+}
+
+.product a{
+    display:inline-block;
+    background:#27ae60;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+}
+
+.product a:hover{
+    background:#1e8449;
+}
+
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #999;
+}
+
+th{
+    background:#3498db;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+
+
+
+.btn{
+    display:inline-block;
+    background:#3498db;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    margin-top:20px;
+}
+
+.btn:hover{
+    background:#21618c;
+}
+
+
+
+.footer{
+    clear:both;
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
